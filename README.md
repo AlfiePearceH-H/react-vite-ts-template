@@ -11,6 +11,7 @@ A starter template for building React applications with TypeScript and Vite. It 
    git clone https://github.com/<your-account>/<your-repository>.git
    cd <your-repository>
    npm install
+   npm audit fix
    ```
 
 3. Start the development server:
@@ -20,6 +21,51 @@ A starter template for building React applications with TypeScript and Vite. It 
    ```
 
 Vite prints the local development URL in the terminal (usually <http://localhost:5173/>).
+
+## Connecting Power Platform
+
+1. Remove the comments from `vite.cocnfig.ts`
+2. Select the correct environment (can be done via the Power Platform cli plugin in VSCode)
+
+> You can find the environment id via admin center or the power platform cli plugin in VSCode
+
+3. Create the power app: - a local access link now appears with npm run dev
+
+```bash
+pa app init -n <name>
+```
+
+4. Push the power app:
+
+```bash
+npm run build
+pa app push
+```
+
+5. Add the power app to the correct solution in [Power Apps](https://make.powerapps.com/)
+
+## Connecting to power platform data sources
+
+### Dataverse table
+
+```bash
+pa app add data-source --connector dataverse --table <table-logical-name>
+```
+> organisation URL can be found via the settings button in the top right of [Power Apps](https://make.powerapps.com/) ***In the correct environment*** > Session Details > Instance url
+
+### Power Automate Flow
+
+1. Get the flow ID. Easiest way is running:
+
+```bash
+pa app list-flows
+```
+
+2. Add the flow:
+
+```bash
+pa app add flow -f <flow-id>
+```
 
 ## Available commands
 
