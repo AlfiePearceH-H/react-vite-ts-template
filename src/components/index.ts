@@ -16,3 +16,6 @@ export * as ErrorComponent from './errors'
 
 // BookingDialog/index.ts
 export * from "./BookingDialog"
+
+// Search/index.ts
+export {Search} from './search'
