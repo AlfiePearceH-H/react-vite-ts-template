@@ -11,7 +11,7 @@ body,
 	margin: 0;
 }
 
-/* Interactive */
+/* Buttons */
 .btn--primary {
 	background-color: var(--blue);
 	color: white;
@@ -29,6 +29,26 @@ body,
 	background-color: var(--light-grey);
 	color: black;
 	border: 1px solid black;
+	opacity: 50%;
+}
+
+.btn--icon {
+	background-color: transparent;
+	color: white;
+	border-radius: 100px;
+	padding: 5px;
+	transition: all 0.2s;
+	cursor: pointer;
+	padding: 5px;
+	font-size: 1rem;
+}
+.btn--icon:hover {
+	background-color: white;
+	color: black;
+}
+.btn--icon:disabled {
+	background-color: var(--light-grey);
+	color: black;
 	opacity: 50%;
 }
 
