@@ -18,38 +18,28 @@ import Search from "./search/Search";
 import { createTokenizedFuzzySearch } from "./search/fuzzySearch";
 
 type RecordItem = {
-  name: string;
-  email: string;
-  address: { city: string };
-  owner: string;
+	name: string;
+	email: string;
+	address: { city: string };
+	owner: string;
 };
 
 function RecordList({ records, currentUser }: { records: RecordItem[]; currentUser: string }) {
-  const [query, setQuery] = useState("");
-  const [forMeOnly, setForMeOnly] = useState(false);
+	const [query, setQuery] = useState("");
+	const [forMeOnly, setForMeOnly] = useState(false);
 
-  const fuse = useMemo(
-    () => createTokenizedFuzzySearch(records, ["name", "email", "address.city"]),
-    [records],
-  );
-  const results = useMemo(() => {
-    const matches = query.trim() ? fuse.search(query).map(({ item }) => item) : records;
-    return forMeOnly ? matches.filter((record) => record.owner === currentUser) : matches;
-  }, [currentUser, forMeOnly, fuse, query, records]);
+	const fuse = useMemo(() => createTokenizedFuzzySearch(records, ["name", "email", "address.city"]), [records]);
+	const results = useMemo(() => {
+		const matches = query.trim() ? fuse.search(query).map(({ item }) => item) : records;
+		return forMeOnly ? matches.filter((record) => record.owner === currentUser) : matches;
+	}, [currentUser, forMeOnly, fuse, query, records]);
 
-  return (
-    <>
-      <Search
-        value={query}
-        onChange={setQuery}
-        resultCount={results.length}
-        totalCount={records.length}
-        onForMe={() => setForMeOnly((active) => !active)}
-        forMeActive={forMeOnly}
-      />
-      {/* Render results here. */}
-    </>
-  );
+	return (
+		<>
+			<Search value={query} onChange={setQuery} resultCount={results.length} totalCount={records.length} onForMe={() => setForMeOnly((active) => !active)} forMeActive={forMeOnly} />
+			{/* Render results here. */}
+		</>
+	);
 }
 ```
 
@@ -76,15 +66,15 @@ the query as usual.
 
 ```tsx
 <Search
-  value={query}
-  onChange={setQuery}
-  resultCount={results.length}
-  totalCount={records.length}
-  onForMe={toggleForMe}
-  forMeActive={forMeOnly}
-  exactTermActions={{
-    report: () => navigate("/report"),
-  }}
+	value={query}
+	onChange={setQuery}
+	resultCount={results.length}
+	totalCount={records.length}
+	onForMe={toggleForMe}
+	forMeActive={forMeOnly}
+	exactTermActions={{
+		report: () => navigate("/report"),
+	}}
 />
 ```
 

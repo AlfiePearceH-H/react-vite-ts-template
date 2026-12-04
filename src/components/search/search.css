@@ -1,91 +1,91 @@
 .reusable-search {
-  display: grid;
-  gap: 6px;
-  width: 100%;
-  max-width: 1040px;
-  margin: 20px auto 0;
-  padding: 0 16px;
+	display: grid;
+	gap: 6px;
+	width: 100%;
+	max-width: 1040px;
+	margin: 20px auto 0;
+	padding: 0 16px;
 }
 
 .reusable-search-label {
-  font-weight: 600;
+	font-weight: 600;
 }
 
 .reusable-search-input-wrap {
-  position: relative;
-  min-width: 0;
+	position: relative;
+	min-width: 0;
 }
 
 .reusable-search-input-wrap input {
-  width: 100%;
-  min-width: 0;
-  padding: 8px 84px 8px 10px;
-  border: 1px solid #263846;
-  border-radius: 6px;
-  background: white;
-  color: #17212a;
+	width: 100%;
+	min-width: 0;
+	padding: 8px 84px 8px 10px;
+	border: 1px solid #263846;
+	border-radius: 6px;
+	background: white;
+	color: #17212a;
 }
 
 .reusable-search-input-wrap input::-webkit-search-cancel-button {
-  display: none;
+	display: none;
 }
 
 .reusable-search-actions {
-  position: absolute;
-  top: 50%;
-  right: 4px;
-  display: flex;
-  align-items: center;
-  gap: 2px;
-  transform: translateY(-50%);
+	position: absolute;
+	top: 50%;
+	right: 4px;
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	transform: translateY(-50%);
 }
 
 .reusable-search .reusable-search-icon-button {
-  display: flex;
-  flex: none;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  padding: 6px;
-  border: 1px solid transparent;
-  border-radius: 50%;
-  background: transparent;
-  color: #263846;
-  cursor: pointer;
+	display: flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	padding: 6px;
+	border: 1px solid transparent;
+	border-radius: 50%;
+	background: transparent;
+	color: #263846;
+	cursor: pointer;
 }
 
 .reusable-search-icon {
-  display: block;
-  width: 22px;
-  height: 22px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-width: 2;
+	display: block;
+	width: 22px;
+	height: 22px;
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-width: 2;
 }
 
 .reusable-search .reusable-search-icon-button:hover,
 .reusable-search .reusable-search-icon-button[aria-pressed="true"] {
-  border-color: #263846;
-  background: #efefef;
+	border-color: #263846;
+	background: #efefef;
 }
 
 .reusable-search .reusable-search-icon-button:focus-visible,
 .reusable-search-input-wrap input:focus-visible {
-  outline: 2px solid #007ac8;
-  outline-offset: 2px;
+	outline: 2px solid #007ac8;
+	outline-offset: 2px;
 }
 
 .reusable-search-help,
 .reusable-search-count {
-  margin: 0;
-  font-size: 0.9rem;
-  color: #263846;
+	margin: 0;
+	font-size: 0.9rem;
+	color: #263846;
 }
 
 @media (max-width: 480px) {
-  .reusable-search {
-    padding: 0 8px;
-  }
+	.reusable-search {
+		padding: 0 8px;
+	}
 }

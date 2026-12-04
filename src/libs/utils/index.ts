@@ -11,4 +11,4 @@ export { formatPercentage, formatFileSize } from "./numbers";
 export { formatName, getInitials } from "./name";
 
 // utils/errors.ts
-export {NotImplementedError} from './errors'
+export { NotImplementedError } from "./errors";

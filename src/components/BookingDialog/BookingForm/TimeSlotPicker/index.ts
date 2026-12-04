@@ -1,1 +1,1 @@
-export { default as TimeSlotPicker} from "./TimeSlotPicker";
+export { default as TimeSlotPicker } from "./TimeSlotPicker";

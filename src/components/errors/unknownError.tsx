@@ -1,13 +1,13 @@
-import './error.css'
+import "./error.css";
 
 interface UnkownErrorProps {
-    error: string
+	error: string;
 }
 
-export function UnkownError({error = "An unkown error has occured"} : UnkownErrorProps) {
-    return (
-        <div id="errorContainer">
-            <p id="unkownErrorMessage">{error}</p>
-        </div>
-    )
+export function UnkownError({ error = "An unkown error has occured" }: UnkownErrorProps) {
+	return (
+		<div id="errorContainer">
+			<p id="unkownErrorMessage">{error}</p>
+		</div>
+	);
 }

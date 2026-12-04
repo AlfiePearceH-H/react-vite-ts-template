@@ -1,9 +1,9 @@
-import './error.css'
+import "./error.css";
 export function ServiceUnavailable() {
-    return (
-        <div id="errorContainer">
-            <h1 id="serviceUnavailableHead">503</h1>
-            <p id="serviceUnavailableBody">Service is temporarily unavailable</p>
-        </div>
-    )
+	return (
+		<div id="errorContainer">
+			<h1 id="serviceUnavailableHead">503</h1>
+			<p id="serviceUnavailableBody">Service is temporarily unavailable</p>
+		</div>
+	);
 }
