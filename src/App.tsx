@@ -1,12 +1,12 @@
 import { Route, Routes } from "react-router";
-import MainPage from "./pages/mainpage";
+import MainPage from "./pages/examplePage";
 
 function App() {
-  return (
-    <Routes>
-      <Route path="/" element={<MainPage />} />
-    </Routes>
-  );
+	return (
+		<Routes>
+			<Route path="/" element={<MainPage />} />
+		</Routes>
+	);
 }
 
 export default App;
