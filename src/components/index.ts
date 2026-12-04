@@ -21,4 +21,4 @@ export * as ErrorComponent from "./errors";
 export { Search } from "./search";
 
 // pageParts/index.ts
-export { Footer } from "./pageParts";
+export { Header, Footer } from "./pageParts";
