@@ -18,7 +18,7 @@ export * as ErrorComponent from "./errors";
 // export * from "./BookingDialog";
 
 // Search/index.ts
-export { Search } from "./search";
+export { Search, createTokenizedFuzzySearch } from "./search";
 
 // pageParts/index.ts
 export { Header, Footer } from "./pageParts";
