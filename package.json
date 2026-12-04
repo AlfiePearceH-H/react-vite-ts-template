@@ -15,6 +15,7 @@
     "@microsoft/power-apps": "^1.5.0",
     "@microsoft/power-apps-vite": "^1.0.13",
     "@tailwindcss/vite": "^4.3.3",
+    "fuse.js": "^7.5.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-router": "^8.4.0",
