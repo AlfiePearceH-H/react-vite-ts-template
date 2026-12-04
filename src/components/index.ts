@@ -6,16 +6,19 @@ export type { UserModel } from "./auth";
 export { GetUser } from "./auth";
 
 // filePicker/index.ts
-export {FilePicker, fileToBase64, fileToPowerAutomateFile, formatFileSize, type SelectedFile} from './filePicker'
+export { FilePicker, fileToBase64, fileToPowerAutomateFile, formatFileSize, type SelectedFile } from "./filePicker";
 
 // multi-select/index.ts
-export { MultiSelect, Option, OptGroup } from './multi-select'
+export { MultiSelect, Option, OptGroup } from "./multi-select";
 
 // errors/index.ts
-export * as ErrorComponent from './errors'
+export * as ErrorComponent from "./errors";
 
 // BookingDialog/index.ts
-export * from "./BookingDialog"
+// export * from "./BookingDialog";
 
 // Search/index.ts
-export {Search} from './search'
+export { Search } from "./search";
+
+// pageParts/index.ts
+export { Footer } from "./pageParts";
