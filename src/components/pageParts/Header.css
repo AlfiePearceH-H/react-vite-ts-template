@@ -2,6 +2,7 @@
 	position: sticky;
 	top: 0;
 	z-index: 10;
+	pointer-events: none;
 }
 
 .main--toolbar {
@@ -14,6 +15,7 @@
 	background-color: var(--blue);
 	color: #fff;
 	box-shadow: 2px 2px 15px 0 rgba(0, 0, 0, 0.6);
+	pointer-events: all;
 }
 
 .main--header-content {
