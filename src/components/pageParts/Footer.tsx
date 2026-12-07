@@ -77,7 +77,7 @@ export default function Footer() {
 						<h3 className="addressPhoneNumber">01376 557311</h3>
 					</div>
 				</div>
-				<img src="public/Holmes-Hills-Stamp-WhiteLogo.png" alt="logo" width={70} height={70} />
+				<img src="Holmes-Hills-Stamp-WhiteLogo.png" alt="logo" width={70} height={70} />
 			</div>
 		</footer>
 	);
